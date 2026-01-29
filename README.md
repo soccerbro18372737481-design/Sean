@@ -1,2 +1,2 @@
-# Sean
+# SnowMo
 Amazing game
